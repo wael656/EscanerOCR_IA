@@ -11,7 +11,7 @@ Prototipos funcionales desarrollados en Python con **Gradio** orientados a agili
 
 No necesitas instalar nada en tu ordenador ni configurar Python en local. Puedes abrir y ejecutar el proyecto directamente en el navegador siguiendo estos pasos:
 
-1. **Abre el archivo del cuaderno:** en este repositorio, haz clic sobre el archivo **`Prototip.ipynb`** *(cambia este nombre si lo guardaste con otro)*.
+1. **Abre el archivo del cuaderno:** en este repositorio, haz clic sobre el archivo **`Prototip.ipynb`**.
 2. **Ábrelo en Google Colab:**
    - Si aparece el botón azul **"Open in Colab"** arriba del archivo, púlsalo directamente.
    - Si no aparece, entra en [colab.research.google.com](https://colab.research.google.com), ve a la pestaña **GitHub**, pega la URL de este repositorio y selecciona el archivo `.ipynb`.
