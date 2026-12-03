@@ -7,6 +7,21 @@ Prototipos funcionales desarrollados en Python con **Gradio** orientados a agili
 
 ---
 
+## Cómo probar y ejecutar el proyecto (paso a paso en Google Colab)
+
+No necesitas instalar nada en tu ordenador ni configurar Python en local. Puedes abrir y ejecutar el proyecto directamente en el navegador siguiendo estos pasos:
+
+1. **Abre el archivo del cuaderno:** en este repositorio, haz clic sobre el archivo **`Prototip.ipynb`** *(cambia este nombre si lo guardaste con otro)*.
+2. **Ábrelo en Google Colab:**
+   - Si aparece el botón azul **"Open in Colab"** arriba del archivo, púlsalo directamente.
+   - Si no aparece, entra en [colab.research.google.com](https://colab.research.google.com), ve a la pestaña **GitHub**, pega la URL de este repositorio y selecciona el archivo `.ipynb`.
+3. **Conecta el entorno:** una vez dentro de Google Colab, pulsa el botón **"Conectar"** en la esquina superior derecha y espera unos segundos hasta que aparezca un check verde.
+4. **Ejecuta todas las celdas:** en el menú superior, haz clic en **Entorno de ejecución > Ejecutar todas** (o pulsa `Ctrl + F9`).
+   - *Nota:* La primera celda instalará automáticamente las librerías necesarias (`gradio` y `easyocr`), por lo que tardará alrededor de 30–60 segundos la primera vez.
+5. **Usa la aplicación interactiva:** baja hasta el final de las celdas ejecutadas; aparecerá la interfaz visual de **Gradio** integrada en la pantalla (junto con un enlace público temporal `gradio.live`) donde podrás subir una imagen de prueba para el escáner OCR o mover los deslizadores del simulador de precios.
+
+---
+
 ## Módulos incluidos
 
 ### 1. Escáner de Check-in con OCR
@@ -29,8 +44,6 @@ Prototipos funcionales desarrollados en Python con **Gradio** orientados a agili
 
 ---
 
-## Ejecución rápida
+## Contexto del proyecto
 
-1. Instala las dependencias necesarias:
-   ```bash
-   pip install gradio easyocr
+Prototipo académico colaborativo desarrollado en el marco del CFGS de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el Institut TIC de Barcelona, enfocado en validación rápida de flujos y automatización de tareas.
